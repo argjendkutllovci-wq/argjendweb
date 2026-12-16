@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages | Horizon Travel</title>
+    <link rel="stylesheet" href="packages.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="logo.png" class="logo" alt="Horizon Travel">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html" class="active">Packages</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a class="reserve" href="booking.html">Rezervo</a>
+    </header>
+
+    <main>
+
+        <h1>Paketat turistike</h1>
+
+        <div class="filters">
+            <button onclick="filterPrice(0, this)" class="selected">
+                Të gjitha
+            </button>
+
+            <button onclick="filterPrice(1, this)">
+                Deri në 400 €
+            </button>
+
+            <button onclick="filterPrice(2, this)">
+                Mbi 400 €
+            </button>
+        </div>
+
+        <div class="packages">
+
+            <div class="package" data-price="399">
+                <img src="greece.jpg" alt="Santorini">
+                <div class="info">
+                    <h2>Santorini</h2>
+                    <p>5 net | Fluturim dhe hotel</p>
+                    <p>Mëngjes i përfshirë</p>
+                    <h3>399 € / person</h3>
+                    <a href="booking.html?dest=Santorini">Rezervo</a>
+                </div>
+            </div>
+
+            <div class="package" data-price="449">
+                <img src="paris.jpg" alt="Paris">
+                <div class="info">
+                    <h2>Paris</h2>
+                    <p>5 net | Fluturim dhe hotel</p>
+                    <p>Mëngjes i përfshirë</p>
+                    <h3>449 € / person</h3>
+                    <a href="booking.html?dest=Paris">Rezervo</a>
+                </div>
+            </div>
+
+            <div class="package" data-price="699">
+                <img src="dubai.jpg" alt="Dubai">
+                <div class="info">
+                    <h2>Dubai</h2>
+                    <p>5 net | Fluturim dhe hotel</p>
+                    <p>Mëngjes i përfshirë</p>
+                    <h3>699 € / person</h3>
+                    <a href="booking.html?dest=Dubai">Rezervo</a>
+                </div>
+            </div>
+
+            <div class="package" data-price="289">
+                <img src="istanbul.jpg" alt="Stamboll">
+                <div class="info">
+                    <h2>Stamboll</h2>
+                    <p>5 net | Fluturim dhe hotel</p>
+                    <p>Mëngjes i përfshirë</p>
+                    <h3>289 € / person</h3>
+                    <a href="booking.html?dest=Stamboll">Rezervo</a>
+                </div>
+            </div>
+
+        </div>
+
+        <section class="offer">
+            <h2>10% zbritje</h2>
+            <p>Kodi promocional HORIZON10</p>
+            <button onclick="copyCode()">Kopjo kodin</button>
+            <p id="message"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Horizon Travel</h3>
+        <p>© 2026 Horizon Travel</p>
+    </footer>
+
+    <script src="packages.js"></script>
+
+</body>
+</html>    
+
