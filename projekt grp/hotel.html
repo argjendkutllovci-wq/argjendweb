@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels | Horizon Travel</title>
+    <link rel="stylesheet" href="hotel.css">
+</head>
+<body>
+
+    <header>
+        <a href="hotel.html">
+            <img src="logo.png" class="logo" alt="Horizon Travel">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="index.html">Packages</a>
+            <a href="hotel.html" class="active">Hotels</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        
+        <a href="booking.html" class="reserve">Rezervo</a>
+    </header>
+
+    <main>
+
+        <h1>Hotelet</h1>
+
+        <div class="filters">
+            <button onclick="filterHotels(0, this)" class="selected">
+                Të gjitha
+            </button>
+
+            <button onclick="filterHotels(4, this)">
+                4 yje
+            </button>
+
+            <button onclick="filterHotels(5, this)">
+                5 yje
+            </button>
+        </div>
+
+        <div class="hotels">
+
+            <div class="hotel" data-stars="5">
+
+                <img src="resort.jpg" alt="Azure Resort">
+
+                <div class="info">
+                    <p class="stars">5 yje</p>
+                    <h2>Azure Resort</h2>
+                    <p>Santorini, Greqi</p>
+                    <p>Wi-Fi, pishinë dhe mëngjes</p>
+                    <h3>110 € / natë</h3>
+                    <a href="booking.html?hotel=azure">Rezervo</a>
+                </div>
+
+            </div>
+
+            <div class="hotel" data-stars="4">
+
+                <img src="cityhotel.jpg" alt="City View Hotel">
+
+                <div class="info">
+                    <p class="stars">4 yje</p>
+                    <h2>City View Hotel</h2>
+                    <p>Paris, Francë</p>
+                    <p>Wi-Fi, parking dhe mëngjes</p>
+                    <h3>85 € / natë</h3>
+                    <a href="booking.html?hotel=cityview">Rezervo</a>
+                </div>
+
+            </div>
+
+            <div class="hotel" data-stars="5">
+
+                <img src="hotel.jpg" alt="Palm Horizon">
+
+                <div class="info">
+                    <p class="stars">5 yje</p>
+                    <h2>Palm Horizon</h2>
+                    <p>Dubai, Emiratet e Bashkuara Arabe</p>
+                    <p>Wi-Fi, plazh privat dhe pishinë</p>
+                    <h3>140 € / natë</h3>
+                    <a href="booking.html?hotel=palm">Rezervo</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <h3>Horizon Travel</h3>
+        <p>© 2026 Horizon Travel</p>
+    </footer>
+
+    <script src="hotel.html"></script>
+
+</body>
+</html>
